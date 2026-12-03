@@ -33,6 +33,17 @@ gemini extensions install https://github.com/antislophq/wolfsms-mcp
 
 Then run `/mcp auth wolfsms` in Gemini CLI to sign in.
 
+### OpenClaw
+
+Install the `wolfsms` skill from [ClawHub](https://clawhub.ai), then add the server and sign in:
+
+```bash
+openclaw mcp set wolfsms '{"url":"https://usewolfsms.com/mcp","transport":"streamable-http","auth":"oauth"}'
+openclaw mcp login wolfsms
+```
+
+The skill, in [`skills/wolfsms`](./skills/wolfsms/SKILL.md), tells the agent how to connect and use the tools.
+
 ### VS Code and GitHub Copilot
 
 Run **Chat: Install Plugin From Source** from the Command Palette and enter `https://github.com/antislophq/wolfsms-mcp`.
