@@ -33,7 +33,7 @@ Call `link_phone` before the other tools unless you already know a phone is link
 
 ## Read messages
 
-`list_messages` returns synced messages, newest first. Narrow it with `address` (the exact sender or recipient), `since` (an ISO 8601 timestamp) and `limit`, and page with `cursor` set to the previous `next_cursor`.
+`list_messages` returns synced messages, newest first. Narrow it with `address` (the exact sender or recipient), `since` (an ISO 8601 timestamp with a UTC offset, such as `2026-12-04T09:00:00Z`) and `limit`, and page with `cursor` set to the previous `next_cursor`.
 
 For "what's the code for my delivery", look at recent messages with a small `limit` and a recent `since`, then quote the code and who sent it.
 
