@@ -10,7 +10,7 @@
   "homepage": "https://usewolfsms.com",
   "repository": "https://github.com/antislophq/wolfsms-mcp",
   "license": "MIT",
-  "logo": ".claude-plugin/icon.png",
+  "logo": "https://usewolfsms.com/logo.svg",
   "keywords": ["wolfsms", "sms", "text-messages", "mcp"],
   "mcpServers": "./.mcp.json"
 }
