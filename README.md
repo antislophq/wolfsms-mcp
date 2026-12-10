@@ -44,6 +44,10 @@ openclaw mcp login wolfsms
 
 The skill, in [`skills/wolfsms`](./skills/wolfsms/SKILL.md), tells the agent how to connect and use the tools.
 
+### Cline
+
+In Cline's MCP Servers panel, open **Remote Servers**, enter the name `wolfsms` and the URL `https://usewolfsms.com/mcp`, choose **Streamable HTTP**, and click **Add Server**. Then click **Authenticate** to sign in. In the Cline CLI, run `cline mcp`, add the same server, and choose **Authorize OAuth**. See [`llms-install.md`](./llms-install.md) for the settings file entry.
+
 ### VS Code and GitHub Copilot
 
 Run **Chat: Install Plugin From Source** from the Command Palette and enter `https://github.com/antislophq/wolfsms-mcp`.
