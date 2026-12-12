@@ -6,6 +6,10 @@ This plugin connects your AI agent to the hosted [WolfSMS](https://usewolfsms.co
 
 ## Installation
 
+### Claude
+
+In Claude on the web, desktop, or mobile, open [WolfSMS in Claude's directory](https://claude.ai/directory/wolfsms), click **Connect**, and sign in. Claude's in-chat connector search may not list it, so use that link.
+
 ### Cursor
 
 In Cursor, type `/add-plugin` in chat, search for **WolfSMS MCP**, and install it.

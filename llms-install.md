@@ -38,6 +38,10 @@ Then the user signs in once:
 
 To add it from the CLI instead of editing the file, run `cline mcp install wolfsms --transport http https://usewolfsms.com/mcp` and choose OAuth with an empty client ID, so Cline registers itself.
 
+## Claude
+
+In Claude on the web, desktop, or mobile, give the user this link to add WolfSMS from Claude's directory: https://claude.ai/directory/wolfsms. Claude's connector search may not list it. They click **Connect** and sign in.
+
 ## Other MCP clients
 
 Add a remote MCP server with the URL `https://usewolfsms.com/mcp` and the Streamable HTTP transport, then sign in when the client asks. The [README](./README.md) has one-line setups for Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, and VS Code.
