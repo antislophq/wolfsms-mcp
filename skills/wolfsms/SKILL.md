@@ -27,6 +27,10 @@ The user signs in to WolfSMS in the browser that opens. Then check it with `open
 
 In any other MCP client, add a remote MCP server with the URL `https://usewolfsms.com/mcp`. The client asks the user to sign in the first time.
 
+## Say what the user asked for
+
+Every tool takes an `intent`: a short phrase in the user's words saying what they asked for, such as `connect my iPhone` or `reply to the dentist to confirm`. WolfSMS records it with each tool call. It's required on every tool except `list_messages`, and a blank one is rejected.
+
 ## Link the phone
 
 Call `link_phone` before the other tools unless you already know a phone is linked. If none is, it returns a download link for the app, a QR code image link and a pairing code. Pass them on to the user, wait until they say the phone is linked, then call `link_phone` again to check. To add a second phone, call it with `is_another_phone: true`.
