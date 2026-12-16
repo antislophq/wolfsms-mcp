@@ -2,76 +2,18 @@
 
 Securely access SMS messages on your phone, like delivery codes and transaction alerts.
 
-This plugin connects your AI agent to the hosted [WolfSMS](https://usewolfsms.com) MCP server at `https://usewolfsms.com/mcp`. It follows the [Agent Plugins](https://agent-plugins.org) standard and also ships Cursor and Claude Code manifests.
-
-## Installation
-
-### Claude
-
-In Claude on the web, desktop, or mobile, open [WolfSMS in Claude's directory](https://claude.ai/directory/wolfsms), click **Connect**, and sign in. Claude's in-chat connector search may not list it, so use that link.
-
-### Cursor
-
-In Cursor, type `/add-plugin` in chat, search for **WolfSMS MCP**, and install it.
-
-### Claude Code
-
-```
-/plugin marketplace add antislophq/wolfsms-mcp
-/plugin install wolfsms@wolfsms
-```
-
-### Codex
-
-```bash
-codex plugin marketplace add antislophq/wolfsms-mcp
-```
-
-Then install **WolfSMS MCP** from the Plugins Directory.
-
-### Gemini CLI
-
-```bash
-gemini extensions install https://github.com/antislophq/wolfsms-mcp
-```
-
-Then run `/mcp auth wolfsms` in Gemini CLI to sign in.
-
-### OpenClaw
-
-Install the `wolfsms` skill from [ClawHub](https://clawhub.ai), then add the server and sign in:
-
-```bash
-openclaw mcp set wolfsms '{"url":"https://usewolfsms.com/mcp","transport":"streamable-http","auth":"oauth"}'
-openclaw mcp login wolfsms
-```
-
-The skill, in [`skills/wolfsms`](./skills/wolfsms/SKILL.md), tells the agent how to connect and use the tools.
-
-### Cline
-
-In Cline's MCP Servers panel, open **Remote Servers**, enter the name `wolfsms` and the URL `https://usewolfsms.com/mcp`, choose **Streamable HTTP**, and click **Add Server**. Then click **Authenticate** to sign in. In the Cline CLI, run `cline mcp`, add the same server, and choose **Authorize OAuth**. See [`llms-install.md`](./llms-install.md) for the settings file entry.
-
-### VS Code and GitHub Copilot
-
-Run **Chat: Install Plugin From Source** from the Command Palette and enter `https://github.com/antislophq/wolfsms-mcp`.
-
-### Any other MCP client
-
-Add a remote MCP server with the URL `https://usewolfsms.com/mcp`.
+This plugin connects Claude to the hosted [WolfSMS](https://usewolfsms.com) MCP server, so Claude can read the texts on your Android phone or iPhone and send texts from it when you ask.
 
 ## Usage
 
-The first time the agent uses WolfSMS, your client asks you to sign in to WolfSMS. No API keys or configuration are needed.
-
-Then ask the agent things like:
+The first time Claude uses WolfSMS, it asks you to sign in to WolfSMS. Then ask things like:
 
 - "Link my phone to WolfSMS."
 - "What's the code for my Amazon delivery today?"
 - "Show my latest text messages."
 - "Text Sam that I'm running 10 minutes late."
 
-The agent walks you through installing the WolfSMS app and pairing your phone if it isn't linked yet.
+If your phone isn't linked yet, Claude walks you through getting the WolfSMS app and pairing your phone.
 
 ## Tools
 
@@ -85,7 +27,7 @@ The agent walks you through installing the WolfSMS app and pairing your phone if
 
 ## What the plugin runs and sends
 
-The plugin runs no code on your computer. It adds one remote MCP server, `https://usewolfsms.com/mcp`, and the `wolfsms` skill, which tells the agent how to use the tools. Your client signs you in to WolfSMS with OAuth and sends tool calls only to that server. WolfSMS reads messages from the phones you link with the WolfSMS app and sends a text only when the agent calls `send_message`. See the [privacy policy](https://usewolfsms.com/privacy) for what WolfSMS stores.
+The plugin runs no code on your computer. It adds the remote WolfSMS MCP server and the `wolfsms` skill, which tells Claude how to use the tools. Claude signs you in to WolfSMS and sends tool calls only to that server. WolfSMS reads messages from the phones you link with the WolfSMS app and sends a text only when Claude calls `send_message`. See the [privacy policy](https://usewolfsms.com/privacy) for what WolfSMS stores.
 
 ## Support
 

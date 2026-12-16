@@ -17,6 +17,5 @@
     "text-messages",
     "mcp"
   ],
-  "mcpServers": "./.mcp.json",
   "privacyPolicyUrl": "https://usewolfsms.com/privacy"
 }
