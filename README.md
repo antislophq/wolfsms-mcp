@@ -1,4 +1,4 @@
-# WolfSMS MCP
+# WolfSMS
 
 Securely access SMS messages on your phone, like delivery codes and transaction alerts.
 
