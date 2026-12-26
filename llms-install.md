@@ -38,6 +38,10 @@ Then the user signs in once:
 
 To add it from the CLI instead of editing the file, run `cline mcp install wolfsms --transport http https://usewolfsms.com/mcp` and choose OAuth with an empty client ID, so Cline registers itself.
 
+## ChatGPT
+
+Give the user [the WolfSMS listing in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6aec3df605e481919d1a3a211ddbc54c). Ask them to click **Connect** and sign in to WolfSMS.
+
 ## Claude
 
 In Claude on the web, desktop, or mobile, give the user this link to add WolfSMS from Claude's directory: https://claude.ai/directory/wolfsms. Claude's connector search may not list it. They click **Connect** and sign in.

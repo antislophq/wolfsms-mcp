@@ -6,6 +6,10 @@ This plugin connects your AI agent to the hosted [WolfSMS](https://usewolfsms.co
 
 ## Installation
 
+### ChatGPT
+
+Open [WolfSMS in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6aec3df605e481919d1a3a211ddbc54c), click **Connect**, and sign in to WolfSMS.
+
 ### Claude
 
 In Claude on the web, desktop, or mobile, open [WolfSMS in Claude's directory](https://claude.ai/directory/wolfsms), click **Connect**, and sign in. Claude's in-chat connector search may not list it, so use that link.
