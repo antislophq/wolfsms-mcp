@@ -48,7 +48,7 @@ In Claude on the web, desktop, or mobile, give the user this link to add WolfSMS
 
 ## Other MCP clients
 
-Add a remote MCP server with the URL `https://usewolfsms.com/mcp` and the Streamable HTTP transport, then sign in when the client asks. The [README](./README.md) has one-line setups for Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, and VS Code.
+Add a remote MCP server with the URL `https://usewolfsms.com/mcp` and the Streamable HTTP transport, then sign in when the client asks. The [README](./README.md) has setup instructions for Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, and VS Code.
 
 ## Check that it works
 
