@@ -16,7 +16,19 @@ In Claude on the web, desktop, or mobile, open [WolfSMS in Claude's directory](h
 
 ### Cursor
 
-In Cursor, type `/add-plugin` in chat, search for **WolfSMS MCP**, and install it.
+Add WolfSMS to `~/.cursor/mcp.json`. If you already have an `mcpServers` section, add only the `wolfsms` entry alongside your other servers.
+
+```json
+{
+  "mcpServers": {
+    "wolfsms": {
+      "url": "https://usewolfsms.com/mcp"
+    }
+  }
+}
+```
+
+Sign in to WolfSMS when Cursor prompts you.
 
 ### Claude Code
 
@@ -66,7 +78,7 @@ Add a remote MCP server with the URL `https://usewolfsms.com/mcp`.
 
 ## Usage
 
-The first time the agent uses WolfSMS, your client asks you to sign in to WolfSMS. No API keys or configuration are needed.
+If you haven't signed in yet, your client asks you to sign in to WolfSMS the first time you use it. You don't need an API key.
 
 Then ask the agent things like:
 
