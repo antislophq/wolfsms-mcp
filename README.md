@@ -101,3 +101,7 @@ The plugin runs no code on your computer. It adds one remote MCP server, `https:
 ## License
 
 [MIT](./LICENSE)
+
+---
+
+[ViralAgent.si](https://viralagent.si/)
