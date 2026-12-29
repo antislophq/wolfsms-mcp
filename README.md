@@ -1,5 +1,7 @@
 # WolfSMS MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-antislophq-wolfsms-mcp-a31aa2f6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-antislophq-wolfsms-mcp-a31aa2f6)
+
 Securely access SMS messages on your phone, like delivery codes and transaction alerts.
 
 This plugin connects your AI agent to the hosted [WolfSMS](https://usewolfsms.com) MCP server at `https://usewolfsms.com/mcp`. It follows the [Agent Plugins](https://agent-plugins.org) standard and also ships Cursor and Claude Code manifests.
